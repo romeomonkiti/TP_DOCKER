@@ -1,0 +1,9 @@
+Réponses aux questions
+Combien d'images ont été téléchargées ?
+Une seule.
+Pourquoi ?
+Parce que les trois conteneurs utilisent la même image nginx.
+Combien de conteneurs sont actifs ?
+Trois conteneurs.
+Que démontre cette observation ?
+Une même image peut servir à créer plusieurs conteneurs indépendants. L'image est le modèle, tandis que chaque conteneur est une instance de ce modèle.

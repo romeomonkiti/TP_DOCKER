@@ -1,0 +1,9 @@
+Réponse aux questions
+Le fichier est-il présent ?
+Non.
+Pourquoi ?
+Parce qu'un nouveau conteneur est créé à partir de l'image Ubuntu. 
+Les modifications apportées dans le premier conteneur ne sont pas présentes dans le second.
+Conclusion
+Les données enregistrées uniquement dans un conteneur ne persistent pas d'un conteneur à un autre. 
+Pour conserver les données au-delà de la vie d'un conteneur, il faut utiliser un volume Docker.
